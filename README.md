@@ -300,3 +300,7 @@ The C: drive is nearly full: keep temp and large files on D:.
 `legacy/` holds the first approach (cut network at junctions, nearest counting point wins)
 and its QGIS project `gpr-map.qgz`. It is kept for reference; outputs in `legacy/output/`
 are not in git.
+
+## Disk cleanup (31 December 2026)
+
+- `D:\QGIS\BODT10k\Polska_SHP.zip` was deleted (outdated snapshot). The extracted `data/bdot/skdr_krajowe.gpkg` is kept, so the normal pipeline runs without it. Download a new BDOT10k snapshot to that path before using `--extract`.
